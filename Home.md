@@ -1,5 +1,5 @@
 
-**5.1 Video Notes: Beneficial and Harmful Effects **
+**5.1 Video Notes: Beneficial and Harmful Effects**
 * WII and iPhone
 * * WII before iPhone
 * * Both have accelerometers, in development for same periods of time
