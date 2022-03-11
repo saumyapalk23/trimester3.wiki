@@ -29,6 +29,8 @@ Microtransactions
 * Comp innovations may harm society, economy, culture
 * Impossible for a programmer to consider all the ways a computing innovation is used
 * Rapid sharing of a program results in impacts beyond intended purpose/control
+
+
 **5.2 Video Notes: Digital Divide**
 * Issues that contribute to divide
 * Internet access varies bw all areas
@@ -38,6 +40,7 @@ Microtransactions
 * Demographics (Age, Religion) → less likely to have these things
 * Countries: computers not common in rural areas, small # of websites, internet to protect/advocate govt, high surveillance to protect govt.
 * Digital divide affects grps, individuals, raises issues, affected by actions of orgs, individuals, etc.
+
 **5.3 Video 1: Computing Bias**
 * How bias exists in computing divisions
 * Netflix?
@@ -53,6 +56,7 @@ Microtransactions
 * * Facebook vs insta vs snap vs tiktok
 * * * Tiktok: geared to ppl who like fast vids
 * * * Facebook: only for boomers
+
 **5.4 Video 1: Crowdsourcing**
 * Explain how ppl participate in problem solving processes at scale
 * Public data sets
